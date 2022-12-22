@@ -51,14 +51,8 @@ Portability | "+" | The Model can be easily moved compared to Datum
 Use of Standard Parts | "+" | Standard parts are easily available
 Cost | "+" | The Expenses are little lesser than Datum
 
-<!--EndFragment-->
-</body>
-</html>
 
 
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
 
 DESIGN 3
