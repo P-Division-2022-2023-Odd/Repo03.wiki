@@ -42,7 +42,7 @@ Cost | "-" | The model is bit costlier to that of Datum
 <body>
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
-2
+DESIGN 2
 Objective |Score Allocated| Justification for the Score
 -- | -- | -- 
 Safety |  "-" |The model is not safer compared to the Datum|
@@ -60,7 +60,8 @@ Cost | "+" | The Expenses are little lesser than Datum
 <body>
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
-3
+
+DESIGN 3
 Objective |Score Allocated| Justification for the Score
 -- | -- | -- 
 Safety | "++" | The Machine Is more safer
@@ -69,14 +70,9 @@ Portability | "-" | Portability Requies extra external energy
 Use of Standard Parts | "0" | Chances of standard parts availibity is same as Datum
 Cost | "-" | The Expenses are little costlier than datum
 
-<!--EndFragment-->
-</body>
-</html>
 
 
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+DESIGN 4
  
 Objective |Score Allocated| Justification for the Score
 -- | -- | --
@@ -86,6 +82,3 @@ Portability | Datum | Taken As Reference
 Use of Standard Parts | Datum | Taken As Reference
 Cost | Datum | Taken As Reference
 
-<!--EndFragment-->
-</body>
-</html>
