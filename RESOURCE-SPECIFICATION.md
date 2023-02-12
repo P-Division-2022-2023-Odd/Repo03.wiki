@@ -26,7 +26,7 @@ Mass= 25.9 g
 
 |Name | Specification |  
 | --- | --- | 
-|Top Plate|Laser Cut 2mm clear acrylic sanded with 220 grit| 
+|Top Plate|Laser Cut 4mm clear acrylic sanded with 60cm(b)*15cm(l)*8cm(h)| 
 |Side Rails, Qty of 2|Laser Cut 6mm acrlylic sheet| 
 |Motor Rail|Laser Cut 6mm | acrlylic sheet
 |End Plate|Laser Cut 3mm acrlylic sheet|"|
